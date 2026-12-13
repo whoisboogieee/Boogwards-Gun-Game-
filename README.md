@@ -1,5 +1,7 @@
 # Boogwards-Gun-Game-
+
 A Cyberpunk 2077 mod using CET where every kill gives you a new weapon. It is a remake of the "New Weapon Every Kill" mod written from scratch and given a few more features.
+
 WORK IN PROGRESS, LEARNING PROJECT, SHARED FOR TESTING
 
 What it does:
@@ -13,19 +15,29 @@ Additional Features:
 - CET Hotkey Settings
 
 Install:
+
 Copy the downloaded "Gun Game++" folder into your local CET mods folder
+
 ex.) Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks\mods\
+
 Start the game
+
 Open CET overlay (should pop-up in bottom left telling the overlay hotkey, natively "`"
+
 Console should say, "Gun Game++ Loaded"
 
 Hotkeys:
+
 Give Random weapon: Gives a random weapon on press
+
 Dump ALL weapon records: Writes every weapon record in game to weapons.txt (mainly for testing mods)
+
 Save weapon list to file: Writes all the weapons the mod can give, and the modded weapons too
 
 Modded Weapons:
+
 Weapon mods are NOT required, you can play this completely vanilla weapons.
+
 Make sure all added mods are Cyberpunk version 2.5
 
 mod_prefixes.txt lists and shows all prefixes from modded weapon IDs, if the weapon ID starts with these prefixes they will appear as modded weapons
@@ -59,8 +71,11 @@ Weapon Mods I did test so far:
 - Call of Duty Gun Pack by sabbath7991
 
 WIP Features: (Coming s00n)
+
 Setting for ammo (How frequent you are receiving ammo after each weapon given)
+
 Dual-Wield 
+
 Cyberware Weapons
 
 Credits:
