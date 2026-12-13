@@ -33,14 +33,23 @@ There is the chance that some modded weapons show the same prefix as vanilla wea
 
 DO BEFORE ADDING MODS:
 Launch Game with GunGame mod downloaded and installed
+
 Open CET Console
+
 Press keybinds: 
+
 Save weapon list to file and Dump ALL weapon records
+
 Look in console and you should have all "usable weapons", "saved weapons", and "dumped weapons"
+
 i suggest writing this down as this will let you know if these weapons and their prefixes have saved
-download you weapon mods
+
+download your weapon mods
+
 relaunch the game and press both keybinds again
+
 open console
+
 you numbers should go up if they worked, if not please lmk what weapon mod you are using
 
 Weapon Mods I did test so far:
